@@ -1,0 +1,36 @@
+{
+ "phd_advisor": [
+  {
+   "name": "Sarah Locke",
+   "dept": "Mathematics and Statistics",
+   "year": "2021",
+   "thesis": "Proper Orthogonal Decomposition: New Approximation Theory and a New Computational Approach"
+  },
+  {
+   "name": "Hiba Ghassan Fareed",
+   "dept": "Mathematics and Statistics",
+   "year": "2018",
+   "thesis": "Incremental Proper Orthogonal Decomposition for PDE Simulation Data: Algorithms and Analysis"
+  },
+  {
+   "name": "Yangwen Zhang",
+   "dept": "Mathematics and Statistics",
+   "year": "2018",
+   "thesis": "HDG Methods for Dirichlet Boundary Control of PDEs",
+   "coadvisor": "Xiaoming He"
+  },
+  {
+   "name": "Madhuka Weerasinghe",
+   "dept": "Mathematics and Statistics",
+   "year": "2017",
+   "thesis": "Balanced Truncation Model Reduction of Nonlinear Cable-Mass PDE System"
+  }
+ ],
+ "masters_advisor": [
+  {
+   "name": "Andrew Janes",
+   "dept": "Mathematics and Statistics",
+   "year": "2023"
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+/* Shared styles for johnsingler.github.io  (matches the CV: Inter, green accent) */
+:root {
+  --ink: #1a1a1a;
+  --muted: #5f5f5f;
+  --accent: #0b6e4f;
+  --accent-soft: #e7f2ee;
+  --rule: #dcdcdc;
+  --bg: #ffffff;
+  --bg-alt: #f7f7f5;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #ececec;
+    --muted: #b0b0b0;
+    --accent: #5cc9a1;
+    --accent-soft: #1d2f29;
+    --rule: #3a3a3a;
+    --bg: #151515;
+    --bg-alt: #1d1d1d;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.6 "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--accent); text-underline-offset: 2px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+.skip { position: absolute; left: -999px; top: 0; background: var(--bg); padding: .5rem 1rem; }
+.skip:focus { left: 1rem; }
+
+header.site {
+  border-bottom: 1px solid var(--rule);
+}
+header.site .wrap { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 1.5rem; padding-top: 1.1rem; padding-bottom: 1.1rem; }
+header.site .name { font-weight: 700; font-size: 1.15rem; color: var(--ink); text-decoration: none; }
+nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
+nav a { color: var(--muted); text-decoration: none; font-weight: 500; }
+nav a:hover { color: var(--accent); }
+nav a[aria-current="page"] { color: var(--accent); border-bottom: 2px solid var(--accent); }
+
+.wrap { max-width: 50rem; margin: 0 auto; padding-left: 1rem; padding-right: 1rem; }
+main { padding-top: 2.25rem; padding-bottom: 3rem; }
+
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .3rem; letter-spacing: -0.01em; }
+h2 {
+  font-size: .85rem; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--accent); margin: 2.4rem 0 .9rem; padding-bottom: .35rem;
+  border-bottom: 1px solid var(--rule);
+}
+h2 .count { color: var(--muted); font-weight: 500; letter-spacing: .02em; text-transform: none; }
+h3 { font-size: 1rem; margin: 1.5rem 0 .5rem; color: var(--muted); }
+.role { color: var(--accent); font-size: 1.15rem; margin: 0; }
+.org { color: var(--muted); margin: 0 0 1.5rem; }
+.lead { font-size: 1.05rem; }
+.muted { color: var(--muted); }
+.small { font-size: .9rem; }
+
+.links { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 1.25rem 0 0; list-style: none; }
+.links a {
+  display: inline-block; padding: .35rem .8rem; border-radius: 999px;
+  background: var(--accent-soft); text-decoration: none; font-weight: 500; font-size: .95rem;
+}
+
+.contact { background: var(--bg-alt); border-radius: 10px; padding: 1rem 1.25rem; }
+.contact p { margin: .2rem 0; }
+
+/* Publication list */
+.pubnote { color: var(--muted); font-size: .92rem; }
+ol.pubs { list-style: none; margin: 0; padding: 0; }
+ol.pubs li { display: grid; grid-template-columns: 3.2rem 1fr; gap: 0 .5rem; margin: 0 0 1.05rem; }
+ol.pubs .label { font-weight: 700; color: var(--accent); font-size: .9rem; padding-top: .1rem; }
+ol.pubs .title { font-weight: 600; }
+ol.pubs .title a { color: var(--ink); text-decoration: none; }
+ol.pubs .title a:hover { color: var(--accent); text-decoration: underline; }
+ol.pubs .authors { display: block; }
+ol.pubs .venue { display: block; color: var(--muted); font-size: .92rem; }
+ol.pubs .ids { display: block; font-size: .85rem; }
+ol.pubs .ids a { margin-right: .75rem; }
+.me { font-weight: 700; color: var(--accent); }
+.adv { color: var(--accent); }
+
+.filter { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0 0; }
+.filter a { font-size: .9rem; }
+
+/* Students */
+ul.people { list-style: none; padding: 0; margin: 0; }
+ul.people li { margin: 0 0 .8rem; }
+ul.people .who { font-weight: 600; }
+ul.compact { columns: 2 18rem; column-gap: 2rem; padding: 0; list-style: none; margin: 0; }
+ul.compact li { break-inside: avoid; margin: 0 0 .35rem; }
+
+footer.site { border-top: 1px solid var(--rule); color: var(--muted); font-size: .85rem; }
+footer.site .wrap { padding-top: 1rem; padding-bottom: 2rem; }
+
+@media (max-width: 34rem) {
+  body { font-size: 16px; }
+  h1 { font-size: 1.65rem; }
+  ol.pubs li { grid-template-columns: 2.7rem 1fr; }
+}
