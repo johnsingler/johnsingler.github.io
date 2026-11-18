@@ -103,3 +103,10 @@ footer.site .wrap { padding-top: 1rem; padding-bottom: 2rem; }
   h1 { font-size: 1.65rem; }
   ol.pubs li { grid-template-columns: 2.7rem 1fr; }
 }
+
+/* Recent work on the home page: labels are years or "Preprint" */
+ol.pubs.recent li { grid-template-columns: 4.9rem 1fr; }
+@media (max-width: 36rem) {
+  ol.pubs.recent li { grid-template-columns: 1fr; }
+  ol.pubs.recent .label { padding-top: 0; }
+}

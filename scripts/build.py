@@ -160,7 +160,7 @@ def recent(entries, k=5):
     for e in pool[:k]:
         label = "Preprint" if e["keywords"] == "preprint" else e.get("year", "")
         lis.append(item(e, label))
-    return '<ol class="pubs">\n' + "\n".join(lis) + "\n</ol>"
+    return '<ol class="pubs recent">\n' + "\n".join(lis) + "\n</ol>"
 
 
 # ---------------------------------------------------------------- students
