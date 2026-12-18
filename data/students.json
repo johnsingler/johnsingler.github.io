@@ -1,6 +1,12 @@
 {
  "phd_advisor": [
   {
+   "name": "Liangya Pi",
+   "dept": "Mathematics and Statistics",
+   "year": "2026",
+   "thesis": "Incremental Proper Orthogonal Decomposition for Piecewise Linear-in-Time Data"
+  },
+  {
    "name": "Sarah Locke",
    "dept": "Mathematics and Statistics",
    "year": "2021",
